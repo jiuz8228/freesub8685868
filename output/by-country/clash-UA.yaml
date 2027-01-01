@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 178.93.231.16
+  server: 178.93.231.7
   port: 52014
   udp: true
   type: vless
@@ -43,7 +43,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  server: 178.93.231.7
+  server: 178.93.231.16
   port: 52014
   udp: true
   type: vless
